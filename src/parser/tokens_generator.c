@@ -1,15 +1,3 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   tokens_generator.c                                 :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: dicisner <diegocl02@gmail.com>             +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2022/05/22 22:55:49 by dicisner          #+#    #+#             */
-/*   Updated: 2022/06/01 19:20:38 by dicisner         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
 #include "minishell.h"
 
 // Return a pointer to the end of the string token
@@ -86,7 +74,7 @@ void	*get_set_token(t_list **tokens, char *start, char *end, t_shell *shell)
 }
 
 // Return a list of tokens from a input string
-// A token can be a string surronded by blank spaces, a pipe, 
+// A token can be a string surronded by blank spaces, a pipe,
 // a string surrounded by quotes, expand env variables if needed
 t_list	*input_to_tokens_lst(char *input, t_shell *shell)
 {

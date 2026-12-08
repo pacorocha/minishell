@@ -2,3 +2,12 @@
 
 minishell
 .vscode
+
+/build/
+/dist/
+/coverage/
+/node_modules/
+/.cache/
+/__pycache__/
+/.venv/
+/venv/
